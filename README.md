@@ -3,11 +3,10 @@
 🎓 CSE-AI Student at M.J.R. College of Engineering and Technology
 
 💻 Skills:
+- AI
 - Python
-- Machine Learning
 - Generative AI
-- Git & GitHub
-
+  
 🚀 Projects:
 - PDF Answering Chatbot
 - Natural Language to SQL
@@ -20,4 +19,5 @@
 - AI
 - Machine Learning
 - LangChain
+- Data Analysts
 
